@@ -1,0 +1,11 @@
+@here Chicos el día de mañana veremos los siguientes temas: 
+
+Operadores aritméticos, lógicos y de comparación
+
+Modulo 2 Tipos de datos primitivos - Operadores
+https://lenguajejs.com/javascript/
+
+Mod
+Estructuras condicionales (if, else, switch)
+
+https://www.youtube.com/watch?v=A9TBH7tKwVk
